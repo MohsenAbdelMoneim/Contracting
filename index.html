@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="شركة البنيان الذهبي للمقاولات العامة - حلول إنشائية متكاملة، تشطيبات، ترميم، صيانة، إدارة مشاريع وإشراف هندسي بأعلى معايير الجودة." />
+<meta name="keywords" content="مقاولات, بناء, تشطيبات, ترميم, صيانة, إدارة مشاريع, إشراف هندسي, شركة إنشاءات" />
+<meta name="author" content="البنيان الذهبي للمقاولات" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="البنيان الذهبي للمقاولات العامة" />
+<meta property="og:description" content="حلول إنشائية متكاملة بمعايير عالمية - مقاولات، تشطيبات، ترميم، صيانة وإدارة مشاريع." />
+<meta property="og:locale" content="ar_SA" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="البنيان الذهبي للمقاولات العامة" />
+<meta name="twitter:description" content="حلول إنشائية متكاملة بمعايير عالمية." />
+<title>البنيان الذهبي للمقاولات العامة | حلول إنشائية متكاملة</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230F172A'/%3E%3Cpath d='M16 46V26l16-10 16 10v20H36V34h-8v12z' fill='%23F59E0B'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: '#0F172A',
+          carbon: '#111827',
+          gold: '#F59E0B',
+          goldSoft: '#FBBF24',
+        },
+        fontFamily: {
+          sans: ['Cairo', 'system-ui', 'sans-serif'],
+        },
+        boxShadow: {
+          glow: '0 0 40px -10px rgba(245, 158, 11, 0.45)',
+        },
+      },
+    },
+  };
+</script>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-navy text-white font-sans antialiased overflow-x-hidden">
+<!-- Top progress bar -->
+<div id="scroll-progress" class="fixed top-0 right-0 h-[3px] bg-gold z-[60] w-0 transition-[width] duration-150"></div>
+<!-- Navbar -->
+<header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <nav class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between h-20">
+    <a href="#home" class="flex items-center gap-3 group">
+      <span class="w-11 h-11 rounded-xl bg-gradient-to-br from-gold to-amber-600 grid place-items-center shadow-glow">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.5" class="w-6 h-6"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-8h6v8"/></svg>
+      </span>
+      <div class="leading-tight">
+        <div class="font-extrabold text-lg">البنيان الذهبي</div>
+        <div class="text-[11px] text-gold tracking-widest">CONSTRUCTION CO.</div>
+      </div>
+    </a>
+    <ul class="hidden lg:flex items-center gap-9 text-sm font-semibold">
+      <li><a class="nav-link" href="#home">الرئيسية</a></li>
+      <li><a class="nav-link" href="#about">من نحن</a></li>
+      <li><a class="nav-link" href="#services">خدماتنا</a></li>
+      <li><a class="nav-link" href="#projects">مشاريعنا</a></li>
+      <li><a class="nav-link" href="#why">لماذا نحن</a></li>
+      <li><a class="nav-link" href="#contact">تواصل معنا</a></li>
+    </ul>
+    <a href="#contact" class="hidden lg:inline-flex items-center gap-2 bg-gold text-navy font-bold px-5 py-2.5 rounded-full hover:bg-goldSoft transition shadow-glow">
+      اطلب عرض سعر
+    </a>
+    <button id="menu-btn" class="lg:hidden w-11 h-11 grid place-items-center rounded-lg bg-white/5 border border-white/10" aria-label="القائمة">
+      <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-6 h-6"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </nav>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="lg:hidden hidden bg-navy/95 backdrop-blur-lg border-t border-white/10">
+    <ul class="px-5 py-6 flex flex-col gap-1 text-base font-semibold">
+      <li><a class="mobile-link" href="#home">الرئيسية</a></li>
+      <li><a class="mobile-link" href="#about">من نحن</a></li>
+      <li><a class="mobile-link" href="#services">خدماتنا</a></li>
+      <li><a class="mobile-link" href="#projects">مشاريعنا</a></li>
+      <li><a class="mobile-link" href="#why">لماذا نحن</a></li>
+      <li><a class="mobile-link" href="#contact">تواصل معنا</a></li>
+      <li class="pt-3"><a href="#contact" class="block text-center bg-gold text-navy font-bold py-3 rounded-full">اطلب عرض سعر</a></li>
+    </ul>
+  </div>
+</header>
+<!-- Hero -->
+<section id="home" class="relative min-h-screen flex items-center pt-28 pb-20 overflow-hidden">
+  <div class="absolute inset-0 -z-10">
+    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=2000&q=80" alt="مشروع إنشائي" class="w-full h-full object-cover opacity-25" />
+    <div class="absolute inset-0 bg-gradient-to-l from-navy via-navy/85 to-navy/60"></div>
+    <div class="absolute -top-32 -left-32 w-[500px] h-[500px] bg-gold/20 rounded-full blur-3xl"></div>
+  </div>
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-12 items-center w-full">
+    <div data-animate>
+      <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-gold mb-6">
+        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+        أكثر من 18 عامًا من التميّز في الإنشاءات
+      </span>
+      <h1 class="text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-6">
+        نبني <span class="text-gold">الثقة</span><br/>
+        قبل أن نبني <span class="bg-gradient-to-l from-gold to-amber-300 bg-clip-text text-transparent">المباني</span>
+      </h1>
+      <p class="text-lg text-white/70 leading-relaxed mb-8 max-w-xl">
+        شركة البنيان الذهبي للمقاولات العامة، شريكك الموثوق في تنفيذ المشاريع السكنية والتجارية والصناعية بأعلى معايير الجودة العالمية وفي الوقت المحدد.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#projects" class="inline-flex items-center gap-2 bg-gold text-navy font-bold px-7 py-4 rounded-full hover:bg-goldSoft transition shadow-glow">
+          استعرض مشاريعنا
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="w-5 h-5 rotate-180"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="inline-flex items-center gap-2 bg-white/5 border border-white/15 text-white font-bold px-7 py-4 rounded-full hover:bg-white/10 transition">
+          تواصل معنا
+        </a>
+      </div>
+      <div class="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-white/10 max-w-lg">
+        <div><div class="text-3xl font-extrabold text-gold">+250</div><div class="text-xs text-white/60 mt-1">مشروع منجز</div></div>
+        <div><div class="text-3xl font-extrabold text-gold">+18</div><div class="text-xs text-white/60 mt-1">سنة خبرة</div></div>
+        <div><div class="text-3xl font-extrabold text-gold">+120</div><div class="text-xs text-white/60 mt-1">عميل سعيد</div></div>
+      </div>
+    </div>
+    <div class="relative hidden lg:block" data-animate>
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl ring-1 ring-white/10">
+        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" alt="موقع البناء" class="w-full h-[560px] object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent"></div>
+        <div class="absolute bottom-6 right-6 left-6 backdrop-blur-xl bg-white/10 border border-white/20 rounded-2xl p-5 flex items-center gap-4">
+          <div class="w-14 h-14 rounded-xl bg-gold grid place-items-center text-navy">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="w-7 h-7"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+          </div>
+          <div>
+            <div class="font-bold">شهادات جودة ISO 9001</div>
+            <div class="text-xs text-white/70 mt-1">معتمدون من الجهات الرسمية والمهنية</div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute -top-6 -right-6 w-32 h-32 bg-gold/30 rounded-full blur-2xl -z-10"></div>
+    </div>
+  </div>
+</section>
+<!-- About -->
+<section id="about" class="py-24 bg-carbon relative">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-16" data-animate>
+      <div class="text-gold font-bold tracking-widest text-sm mb-3">من نحن</div>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-5">شركة رائدة في عالم المقاولات والإنشاءات</h2>
+      <p class="text-white/70 leading-relaxed">
+        تأسست شركة البنيان الذهبي عام 2007 لتكون اسمًا موثوقًا في قطاع الإنشاءات، نقدّم حلولًا متكاملة تجمع بين الهندسة الدقيقة، الابتكار، والتنفيذ الاحترافي.
+      </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-card p-8 rounded-2xl" data-animate>
+        <div class="w-14 h-14 rounded-xl bg-gold/15 text-gold grid place-items-center mb-5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="10"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-3">رؤيتنا</h3>
+        <p class="text-white/70 leading-relaxed">أن نكون الشركة الرائدة إقليميًا في تنفيذ المشاريع الإنشائية بمعايير عالمية، ومرجعًا في الجودة والابتكار الهندسي.</p>
+      </div>
+      <div class="glass-card p-8 rounded-2xl" data-animate>
+        <div class="w-14 h-14 rounded-xl bg-gold/15 text-gold grid place-items-center mb-5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-3">رسالتنا</h3>
+        <p class="text-white/70 leading-relaxed">تقديم حلول إنشائية متكاملة تحقّق تطلعات عملائنا، مع الالتزام بأعلى معايير الجودة، السلامة، والاستدامة في كل تفاصيل المشروع.</p>
+      </div>
+      <div class="glass-card p-8 rounded-2xl" data-animate>
+        <div class="w-14 h-14 rounded-xl bg-gold/15 text-gold grid place-items-center mb-5">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-7 h-7"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        </div>
+        <h3 class="text-xl font-bold mb-3">قيمنا الجوهرية</h3>
+        <ul class="text-white/70 space-y-2 text-sm">
+          <li>• النزاهة والشفافية في التعامل</li>
+          <li>• الالتزام بالمواعيد والجودة</li>
+          <li>• الابتكار والتطوير المستمر</li>
+          <li>• السلامة المهنية أولاً</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Services -->
+<section id="services" class="py-24 relative">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-16" data-animate>
+      <div class="text-gold font-bold tracking-widest text-sm mb-3">خدماتنا</div>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-5">حلول إنشائية متكاملة تحت سقف واحد</h2>
+      <p class="text-white/70 leading-relaxed">نقدّم مجموعة شاملة من الخدمات الهندسية والإنشائية لتلبية احتياجات المشاريع السكنية، التجارية، والصناعية.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Service template repeated -->
+      <article class="service-card" data-animate>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-8h6v8"/></svg></div>
+        <h3>المقاولات العامة</h3>
+        <p>تنفيذ المشاريع الإنشائية من الألف إلى الياء، شاملة الأعمال المدنية والمعمارية بإشراف نخبة من المهندسين.</p>
+      </article>
+      <article class="service-card" data-animate>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/></svg></div>
+        <h3>أعمال التشطيبات</h3>
+        <p>تشطيبات داخلية وخارجية فاخرة باستخدام أرقى الخامات وأحدث التقنيات لتمنح مساحتك طابعًا مميزًا.</p>
+      </article>
+      <article class="service-card" data-animate>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>الترميم وإعادة التأهيل</h3>
+        <p>إعادة الحياة للمباني القديمة عبر دراسات هندسية دقيقة وتنفيذ احترافي يحافظ على الهوية ويرفع الكفاءة.</p>
+      </article>
+      <article class="service-card" data-animate>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 008 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c.14.34.22.7.22 1.08 0 .38-.08.74-.22 1.08z"/></svg></div>
+        <h3>الصيانة الشاملة</h3>
+        <p>عقود صيانة دورية ووقائية للمنشآت السكنية والتجارية، تضمن استمرارية الأداء وتقلّل التكاليف على المدى البعيد.</p>
+      </article>
+      <article class="service-card" data-animate>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+        <h3>إدارة المشاريع</h3>
+        <p>تخطيط وإدارة احترافية للمشاريع من حيث الجدول الزمني، الموارد، والميزانية بأحدث منهجيات إدارة المشاريع.</p>
+      </article>
+      <article class="service-card" data-animate>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>الإشراف الهندسي</h3>
+        <p>فريق من المهندسين المعتمدين يضمن تنفيذ الأعمال وفق المخططات والمواصفات الفنية بأعلى دقة.</p>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- Projects -->
+<section id="projects" class="py-24 bg-carbon">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-16" data-animate>
+      <div class="text-gold font-bold tracking-widest text-sm mb-3">مشاريعنا</div>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-5">إنجازات تتحدث عن نفسها</h2>
+      <p class="text-white/70 leading-relaxed">مختارات من المشاريع التي نفّذناها بفخر لعملائنا في مختلف القطاعات.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid"></div>
+  </div>
+</section>
+<!-- Why Choose Us -->
+<section id="why" class="py-24">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-16" data-animate>
+      <div class="text-gold font-bold tracking-widest text-sm mb-3">لماذا نحن</div>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-5">خمسة أسباب تجعلنا خيارك الأول</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="why-card" data-animate>
+        <div class="why-num">01</div>
+        <h3>الجودة العالية</h3>
+        <p>التزام صارم بأعلى المعايير العالمية في كل تفصيلة من تفاصيل المشروع.</p>
+      </div>
+      <div class="why-card" data-animate>
+        <div class="why-num">02</div>
+        <h3>الالتزام بالمواعيد</h3>
+        <p>تسليم المشاريع في الوقت المحدد دون تأخير، لأن وقت العميل ثمين.</p>
+      </div>
+      <div class="why-card" data-animate>
+        <div class="why-num">03</div>
+        <h3>الخبرة الواسعة</h3>
+        <p>أكثر من 18 عامًا من الإنجازات في القطاع السكني والتجاري والصناعي.</p>
+      </div>
+      <div class="why-card" data-animate>
+        <div class="why-num">04</div>
+        <h3>السلامة المهنية</h3>
+        <p>تطبيق صارم لمعايير السلامة في مواقع العمل وفق أحدث الممارسات.</p>
+      </div>
+      <div class="why-card" data-animate>
+        <div class="why-num">05</div>
+        <h3>فريق محترف</h3>
+        <p>نخبة من المهندسين والفنيين المؤهلين والمعتمدين في مختلف التخصصات.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-carbon">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-16" data-animate>
+      <div class="text-gold font-bold tracking-widest text-sm mb-3">آراء عملائنا</div>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-5">ثقة بُنيت على الإنجاز</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-card p-8 rounded-2xl" data-animate>
+        <div class="flex gap-1 text-gold mb-4">★★★★★</div>
+        <p class="text-white/80 leading-relaxed mb-6">"تعاملنا مع البنيان الذهبي في تنفيذ مقرّنا الإداري، والنتيجة فاقت توقعاتنا من حيث الدقة والالتزام بالمواعيد. شكر خاص لفريق الإدارة الهندسية."</p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-gold/20 text-gold grid place-items-center font-bold">أع</div>
+          <div>
+            <div class="font-bold">م. أحمد العتيبي</div>
+            <div class="text-xs text-white/60">المدير العام - مجموعة الأفق</div>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card p-8 rounded-2xl" data-animate>
+        <div class="flex gap-1 text-gold mb-4">★★★★★</div>
+        <p class="text-white/80 leading-relaxed mb-6">"احترافية عالية منذ أول اجتماع وحتى تسليم المشروع. التشطيبات كانت بمستوى فاخر يليق بمشاريع الفنادق العالمية. نوصي بالتعامل معهم بقوة."</p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-gold/20 text-gold grid place-items-center font-bold">سق</div>
+          <div>
+            <div class="font-bold">سارة القحطاني</div>
+            <div class="text-xs text-white/60">مديرة المشاريع - شركة دار العمارة</div>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card p-8 rounded-2xl" data-animate>
+        <div class="flex gap-1 text-gold mb-4">★★★★★</div>
+        <p class="text-white/80 leading-relaxed mb-6">"أوكلنا إليهم ترميم مبنى تراثي قديم، وأظهروا فهمًا عميقًا لمتطلبات المشروع الحساسة. النتيجة كانت مذهلة بصريًا وإنشائيًا."</p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-gold/20 text-gold grid place-items-center font-bold">خم</div>
+          <div>
+            <div class="font-bold">د. خالد المنصور</div>
+            <div class="text-xs text-white/60">رئيس مجلس إدارة - مؤسسة التراث</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact -->
+<section id="contact" class="py-24">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-16" data-animate>
+      <div class="text-gold font-bold tracking-widest text-sm mb-3">تواصل معنا</div>
+      <h2 class="text-3xl md:text-5xl font-extrabold mb-5">ابدأ مشروعك معنا اليوم</h2>
+      <p class="text-white/70">فريقنا جاهز للرد على استفساراتك وتقديم استشارة مجانية لمشروعك.</p>
+    </div>
+    <div class="grid lg:grid-cols-2 gap-8">
+      <div class="space-y-5" data-animate>
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-5">
+          <div class="w-12 h-12 rounded-xl bg-gold/15 text-gold grid place-items-center shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-6 h-6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="font-bold mb-1">العنوان</div>
+            <p class="text-white/70 text-sm">طريق الملك فهد، حي العليا، الرياض - المملكة العربية السعودية</p>
+          </div>
+        </div>
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-5">
+          <div class="w-12 h-12 rounded-xl bg-gold/15 text-gold grid place-items-center shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-6 h-6"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.72 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="font-bold mb-1">الهاتف</div>
+            <a href="tel:+966112345678" class="text-white/70 text-sm hover:text-gold" dir="ltr">+966 11 234 5678</a>
+          </div>
+        </div>
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-5">
+          <div class="w-12 h-12 rounded-xl bg-gold/15 text-gold grid place-items-center shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-6 h-6"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+          </div>
+          <div>
+            <div class="font-bold mb-1">البريد الإلكتروني</div>
+            <a href="mailto:info@albonyan-gold.com" class="text-white/70 text-sm hover:text-gold">info@albonyan-gold.com</a>
+          </div>
+        </div>
+        <div class="glass-card p-6 rounded-2xl flex items-start gap-5">
+          <div class="w-12 h-12 rounded-xl bg-gold/15 text-gold grid place-items-center shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-6 h-6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div>
+            <div class="font-bold mb-1">ساعات العمل</div>
+            <p class="text-white/70 text-sm">الأحد - الخميس: 8:00 ص - 6:00 م<br/>الجمعة - السبت: مغلق</p>
+          </div>
+        </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden ring-1 ring-white/10 min-h-[420px]" data-animate>
+        <iframe class="w-full h-full min-h-[420px]" src="https://www.openstreetmap.org/export/embed.html?bbox=46.65%2C24.68%2C46.72%2C24.72&amp;layer=mapnik" style="filter: invert(0.92) hue-rotate(180deg);" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-carbon border-t border-white/10 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <span class="w-11 h-11 rounded-xl bg-gradient-to-br from-gold to-amber-600 grid place-items-center">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2.5" class="w-6 h-6"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-8h6v8"/></svg>
+          </span>
+          <div>
+            <div class="font-extrabold">البنيان الذهبي</div>
+            <div class="text-[11px] text-gold tracking-widest">CONSTRUCTION CO.</div>
+          </div>
+        </div>
+        <p class="text-sm text-white/60 leading-relaxed">شركة سعودية متخصصة في المقاولات العامة والإنشاءات بمعايير عالمية منذ 2007.</p>
+      </div>
+      <div>
+        <h4 class="font-bold mb-5">روابط سريعة</h4>
+        <ul class="space-y-3 text-sm text-white/60">
+          <li><a class="hover:text-gold transition" href="#home">الرئيسية</a></li>
+          <li><a class="hover:text-gold transition" href="#about">من نحن</a></li>
+          <li><a class="hover:text-gold transition" href="#services">خدماتنا</a></li>
+          <li><a class="hover:text-gold transition" href="#projects">مشاريعنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-5">خدماتنا</h4>
+        <ul class="space-y-3 text-sm text-white/60">
+          <li>المقاولات العامة</li>
+          <li>أعمال التشطيبات</li>
+          <li>الترميم والصيانة</li>
+          <li>إدارة المشاريع</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-5">تواصل معنا</h4>
+        <ul class="space-y-3 text-sm text-white/60">
+          <li>الرياض - حي العليا</li>
+          <li dir="ltr" class="text-right">+966 11 234 5678</li>
+          <li>info@albonyan-gold.com</li>
+        </ul>
+        <div class="flex gap-3 mt-5">
+          <a href="#" class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 grid place-items-center hover:bg-gold hover:text-navy transition"><svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M22 5.8a8.5 8.5 0 01-2.4.7 4.2 4.2 0 001.8-2.3 8.4 8.4 0 01-2.6 1 4.2 4.2 0 00-7.2 3.8A11.9 11.9 0 013 4.8a4.2 4.2 0 001.3 5.6 4.1 4.1 0 01-1.9-.5v.1a4.2 4.2 0 003.4 4.1 4.2 4.2 0 01-1.9.1 4.2 4.2 0 003.9 2.9A8.4 8.4 0 012 18.6a11.9 11.9 0 006.4 1.9c7.7 0 11.9-6.4 11.9-11.9v-.5A8.6 8.6 0 0022 5.8z"/></svg></a>
+          <a href="#" class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 grid place-items-center hover:bg-gold hover:text-navy transition"><svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3v9zM6.5 8.3A1.8 1.8 0 116.5 4.7a1.8 1.8 0 010 3.6zM19 19h-3v-4.7c0-1.1-.4-1.9-1.4-1.9a1.5 1.5 0 00-1.4 1 1.9 1.9 0 00-.1.7V19h-3v-9h3v1.3a3 3 0 012.7-1.5c2 0 3.5 1.3 3.5 4V19z"/></svg></a>
+          <a href="#" class="w-10 h-10 rounded-lg bg-white/5 border border-white/10 grid place-items-center hover:bg-gold hover:text-navy transition"><svg viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 5.3a4.5 4.5 0 100 9 4.5 4.5 0 000-9zm5.8-.3a1.1 1.1 0 11-2.2 0 1.1 1.1 0 012.2 0zM12 9.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="pt-6 border-t border-white/10 text-center text-sm text-white/50">
+      © 2026 شركة البنيان الذهبي للمقاولات العامة. جميع الحقوق محفوظة.
+    </div>
+  </div>
+</footer>
+<!-- WhatsApp -->
+<a href="https://wa.me/966112345678" target="_blank" rel="noopener" aria-label="واتساب" class="fixed bottom-6 left-6 z-50 w-14 h-14 rounded-full bg-green-500 grid place-items-center shadow-2xl hover:scale-110 transition">
+  <svg viewBox="0 0 24 24" fill="white" class="w-7 h-7"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1.1 1-1.1 2.5 0 1.5 1.1 3 1.3 3.2.2.2 2.2 3.3 5.3 4.6 2.6 1 3.1.8 3.7.8.6-.1 1.7-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 00-8.5 15.3L2 22l4.8-1.5A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.9.9-2.8-.2-.3A8 8 0 1112 20z"/></svg>
+</a>
+<script src="script.js" defer></script>
+</body>
+</html>
